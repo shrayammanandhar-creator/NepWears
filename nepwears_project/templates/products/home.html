@@ -1,0 +1,223 @@
+{% extends "base.html" %}
+{% load static %}
+{% load pricing_tags %}
+
+{% block title %}NepWears | Home{% endblock %}
+
+{% block content %}
+  <section class="nw-hero rounded-4 overflow-hidden mb-4">
+    <div class="nw-hero-overlay p-4 p-md-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <h1 class="display-6 fw-bold mb-2">Celebrate Nepali Culture Anywhere in the World</h1>
+          <p class="lead mb-4 text-white-75">Traditional wear, festival-ready packages, and community styles for Nepali people living abroad.</p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="{% url 'products:list' %}?gender=men" class="btn btn-warning btn-lg">Shop Men</a>
+            <a href="{% url 'products:list' %}?gender=women" class="btn btn-outline-light btn-lg">Shop Women</a>
+            <a href="{% url 'products:list' %}?festival={{ upcoming_festival.slug }}" class="btn btn-outline-light btn-lg">Shop by Festival</a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="nw-hero-card p-3 p-md-4">
+            <div class="small text-uppercase text-muted fw-semibold">Today’s offer</div>
+            {% if sale_event %}
+              <div class="fs-5 fw-bold">{{ sale_event.name }} Sale</div>
+              <div class="text-muted">{{ sale_discount_percent }}% off selected items</div>
+              <a class="btn btn-sm btn-warning mt-3" href="#offers">Shop offer</a>
+            {% else %}
+              <div class="fs-5 fw-bold">Festival offers</div>
+              <div class="text-muted">Add events to dataset to activate offers.</div>
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="offers" class="mb-4">
+    <div class="d-flex justify-content-between align-items-center mb-2">
+      <h3 class="mb-0">
+        {% if sale_event %}{{ sale_event.name }} Sale{% else %}Flash sale{% endif %}
+      </h3>
+      <div class="text-muted small">
+        {% if sale_event %}{{ sale_discount_percent }}% off selected items{% else %}Auto-picked from your dataset{% endif %}
+      </div>
+    </div>
+
+    {% if sale_event and sale_products %}
+      <div class="row g-3 mb-4">
+        {% for p in sale_products %}
+          <div class="col-6 col-md-3">
+            <div class="card h-100">
+              {% with img=p.images.first %}
+                {% if img %}
+                  {% if img.image %}
+                    <img class="card-img-top nw-card-img" src="{{ img.image.url }}" alt="{{ img.alt_text|default:p.name }}">
+                  {% elif img.source_url %}
+                    <img class="card-img-top nw-card-img" src="{{ img.source_url }}" alt="{{ img.alt_text|default:p.name }}">
+                  {% else %}
+                    <div class="nw-img-placeholder nw-card-img">NW</div>
+                  {% endif %}
+                {% else %}
+                  <div class="nw-img-placeholder nw-card-img">NW</div>
+                {% endif %}
+              {% endwith %}
+              <div class="card-body">
+                <div class="fw-semibold">{{ p.name }}</div>
+                <div class="text-muted small">{{ p.type|title }}</div>
+                <div class="mt-2">
+                  <span class="text-muted text-decoration-line-through me-2">
+                    {{ currency_symbol }}{{ p.base_price_npr|price_in:currency }}
+                  </span>
+                  <span class="fw-bold">
+                    {{ currency_symbol }}{% discounted_price p.base_price_npr currency sale_discount_percent %}
+                  </span>
+                </div>
+              </div>
+              <div class="card-footer bg-white border-0">
+                <a href="{% url 'products:detail' p.id %}" class="btn btn-sm btn-outline-dark w-100">View</a>
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    <div id="nwFestivalCarousel" class="carousel slide nw-carousel rounded-4 overflow-hidden" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        {% for e in upcoming_events|slice:":3" %}
+          <div class="carousel-item {% if forloop.first %}active{% endif %}">
+            <div class="nw-carousel-slide p-4 p-md-5 position-relative">
+              <a class="stretched-link" aria-label="Shop {{ e.name }}" href="{% url 'products:list' %}?festival={{ e.slug }}"></a>
+              <div class="row align-items-center g-4">
+                <div class="col-lg-7">
+                  <div class="badge text-bg-warning mb-2">Flash sale</div>
+                  <h2 class="fw-bold mb-2">{{ e.name }}</h2>
+                  <div class="text-white-75 mb-2">
+                    {% if e.days_left == 0 %}Today{% else %}In {{ e.days_left }} days{% endif %}
+                  </div>
+                  {% if e.discount_percent %}
+                    <div class="nw-flash-discount mb-3">
+                      {{ e.discount_percent }}% off selected items
+                    </div>
+                  {% endif %}
+                  <a class="btn btn-light btn-lg" href="{% url 'products:list' %}?festival={{ e.slug }}">Shop now</a>
+                </div>
+                <div class="col-lg-5">
+                  {% if e.image_url %}
+                    <img class="nw-carousel-image-img" src="{{ e.image_url }}" alt="{{ e.name }}">
+                  {% else %}
+                    <div class="nw-carousel-image">NW</div>
+                  {% endif %}
+                </div>
+              </div>
+            </div>
+          </div>
+        {% empty %}
+          <div class="carousel-item active">
+            <div class="nw-carousel-slide p-4 p-md-5">
+              <h2 class="fw-bold mb-2">Add festival dataset</h2>
+              <div class="text-white-75">Your banner will automatically rotate upcoming festivals.</div>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#nwFestivalCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#nwFestivalCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+
+  <div class="d-flex justify-content-between align-items-center mb-2">
+    <h3 class="mb-0">Featured products</h3>
+    <a class="btn btn-sm btn-outline-dark" href="{% url 'products:list' %}">View all</a>
+  </div>
+
+  <div class="row g-3 mb-4">
+    {% for p in products|slice:":3" %}
+      <div class="col-12 col-md-4">
+        <div class="card h-100 nw-product-card">
+          {% with img=p.images.first %}
+            {% if img %}
+              {% if img.image %}
+                <img class="card-img-top nw-card-img" src="{{ img.image.url }}" alt="{{ img.alt_text|default:p.name }}">
+              {% elif img.source_url %}
+                <img class="card-img-top nw-card-img" src="{{ img.source_url }}" alt="{{ img.alt_text|default:p.name }}">
+              {% else %}
+                <div class="nw-img-placeholder nw-card-img">NW</div>
+              {% endif %}
+            {% else %}
+              <div class="nw-img-placeholder nw-card-img">NW</div>
+            {% endif %}
+          {% endwith %}
+          <div class="card-body">
+            <div class="d-flex justify-content-between gap-2">
+              <div class="fw-semibold">{{ p.name }}</div>
+              <div class="fw-bold text-nowrap">{{ currency_symbol }}{{ p.base_price_npr|price_in:currency }}</div>
+            </div>
+            <div class="text-muted small">{{ p.type|title }}</div>
+            {% if p.stock_alert_message %}
+              <div class="badge text-bg-warning mt-2">{{ p.stock_alert_message }}</div>
+            {% endif %}
+          </div>
+          <div class="card-footer bg-white border-0 d-flex gap-2">
+            <a href="{% url 'products:detail' p.id %}" class="btn btn-sm btn-outline-dark w-100">View</a>
+            <form method="post" action="{% url 'orders:add_to_cart' p.id %}" class="w-100">
+              {% csrf_token %}
+              <input type="hidden" name="next" value="{{ request.get_full_path }}">
+              <button class="btn btn-sm btn-warning w-100" type="submit">Add to cart</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    {% empty %}
+      <div class="col-12">
+        <div class="alert alert-secondary">No products yet. Import your dataset to start displaying items.</div>
+      </div>
+    {% endfor %}
+  </div>
+
+  <div class="d-flex justify-content-between align-items-center mb-2">
+    <h3 class="mb-0">Recommended for you</h3>
+  </div>
+
+  <div class="row g-3">
+    {% for p in recommended %}
+      <div class="col-6 col-md-3">
+        <div class="card h-100">
+          {% with img=p.images.first %}
+            {% if img %}
+              {% if img.image %}
+                <img class="card-img-top" src="{{ img.image.url }}" alt="{{ img.alt_text|default:p.name }}">
+              {% elif img.source_url %}
+                <img class="card-img-top" src="{{ img.source_url }}" alt="{{ img.alt_text|default:p.name }}">
+              {% else %}
+                <div class="nw-img-placeholder">NW</div>
+              {% endif %}
+            {% else %}
+              <div class="nw-img-placeholder">NW</div>
+            {% endif %}
+          {% endwith %}
+          <div class="card-body">
+            <div class="fw-semibold">{{ p.name }}</div>
+            <div class="text-muted small">{{ p.type|title }}</div>
+            <div class="fw-bold mt-2">{{ currency_symbol }}{{ p.base_price_npr|price_in:currency }}</div>
+          </div>
+          <div class="card-footer bg-white border-0">
+            <a href="{% url 'products:detail' p.id %}" class="btn btn-sm btn-outline-dark w-100">View</a>
+          </div>
+        </div>
+      </div>
+    {% empty %}
+      <div class="col-12">
+        <div class="alert alert-secondary">Recommendations will appear once products and purchase/view history exist.</div>
+      </div>
+    {% endfor %}
+  </div>
+{% endblock %}
+

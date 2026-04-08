@@ -1,0 +1,267 @@
+[
+  {
+    "name": "Nepali National Dress Essentials (Men)",
+    "product_names": [
+      "Daura Suruwal (Men) Classic Set",
+      "Dhaka Topi (Nepali Topi) Folded",
+      "Bhadgaunle Topi (Kalo Topi)",
+      "Wedding Shawl (Unisex)",
+      "Bratabandha Waistcoat (Men)",
+      "Cotton Kurta Suruwal Set (Unisex)"
+    ],
+    "strength": 0.9,
+    "reason": "Daura Suruwal is commonly paired with a topi (Dhaka/Bhadgaunle) and often with a waistcoat/shawl for formal occasions.",
+    "source_urls": [
+      "http://ecs.com.np/features/dented-pride-the-story-of-daura-suruwal-and-dhaka-topi"
+    ]
+  },
+
+  {
+    "name": "Wedding / Formal (Couple) – Classic",
+    "product_names": [
+      "Marriage Daura Suruwal (Men) \u2013 Premium",
+      "Dhaka Topi (Men) \u2013 Wedding Edition",
+      "Wedding Shawl (Unisex)",
+      "Marriage Saree (Women) \u2013 Classic Red"
+    ],
+    "strength": 0.85,
+    "reason": "Formal Nepali wedding look: men\u2019s daura/topi/shawl and women\u2019s red saree are frequently coordinated.",
+    "source_urls": [
+      "http://ecs.com.np/features/dented-pride-the-story-of-daura-suruwal-and-dhaka-topi"
+    ]
+  },
+
+  {
+    "name": "Newar Community Dress & Jatra (Women + Performance)",
+    "product_names": [
+      "Haku Patasi + Chaubandi Cholo Set (Women)",
+      "Tapalan (Newar Traditional Men\u2019s Long Shirt)",
+      "Bhadgaunle Topi (Kalo Topi)",
+      "Lakhe (Lakhey) Costume Mask \u2013 Newar Jatra Performance",
+      "Bhairav Mask (Shiva Bhairava) \u2013 Cultural Replica",
+      "Sweta Bhairav Mask (Replica) \u2013 Jatra Display/Performance"
+    ],
+    "strength": 0.9,
+    "reason": "Newar cultural wear and jatra-related performance items often co-occur for community events and performances.",
+    "source_urls": [
+      "https://swodeshi.com/how-to-wear-newari-dress/",
+      "https://en.wikipedia.org/wiki/Lakhey"
+    ]
+  },
+
+  {
+    "name": "Newar Jatra Performance (Lakhey set)",
+    "product_names": [
+      "Lakhe (Lakhey) Costume Mask \u2013 Newar Jatra Performance",
+      "Lakhe (Lakhey) Full Costume Set \u2013 Newar Cultural Performance",
+      "Bhairav Mask (Shiva Bhairava) \u2013 Cultural Replica"
+    ],
+    "strength": 0.88,
+    "reason": "Lakhey performances center around the mask/costume and related Newar deity imagery.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Lakhey",
+      "https://artsandculture.google.com/story/infamous-but-captivating-lakhe-dance-of-nepal-ichcap/7wVxVo4jDR4cLA?hl=en"
+    ]
+  },
+
+  {
+    "name": "Kids Traditional Starter Set (Pasni + Festivals)",
+    "product_names": [
+      "Daura Suruwal (Kids) Set",
+      "Pasni Kurta Suruwal (Kids) \u2013 Unisex",
+      "Pasni Dhaka Topi (Kids)",
+      "Gunyo Cholo Set (Girl)",
+      "Haku Patasi (Kids) Mini Set (Girl)"
+    ],
+    "strength": 0.8,
+    "reason": "Kids sets for pasni and festivals commonly include traditional outfits plus a topi for boys.",
+    "source_urls": []
+  },
+
+  {
+    "name": "Holi-Friendly Basics",
+    "product_names": [
+      "White Kurta (Men) \u2013 Holi Friendly",
+      "White Kurta (Women) \u2013 Holi Friendly",
+      "Plain White T-Shirt (Unisex) \u2013 Holi",
+      "Color-Safe Dupatta/Scarf (Unisex) \u2013 Holi"
+    ],
+    "strength": 0.75,
+    "reason": "For Holi, light/white basics plus a scarf/dupatta are practical and commonly bought together.",
+    "source_urls": []
+  },
+
+  {
+    "name": "Teej Women\u2019s Red Look",
+    "product_names": [
+      "Red Sari + Blouse Set (Women) \u2013 Teej Special",
+      "Kurta Suruwal Set (Women) \u2013 Teej",
+      "Dashain Women Kurta Suruwal (Women)",
+      "Color-Safe Dupatta/Scarf (Unisex) \u2013 Holi"
+    ],
+    "strength": 0.8,
+    "reason": "Teej is strongly associated with women dressing in red; a dupatta/scarf is a common add-on.",
+    "source_urls": [
+      "https://www.rmpbs.org/news/arts-culture/teej-colorado"
+    ]
+  },
+
+  {
+    "name": "Dashain / Tihar Unisex Kurta Pick",
+    "product_names": [
+      "Dashain Women Kurta Suruwal (Women)",
+      "Tihar Deusi-Bhailo Kurta (Unisex)",
+      "Dhaka Topi (Nepali Topi) Folded"
+    ],
+    "strength": 0.65,
+    "reason": "During major festivals, shoppers often mix and match kurta sets with a topi for a complete look.",
+    "source_urls": []
+  },
+
+  {
+    "name": "Chhath / Janmashtami (Terai) Essentials",
+    "product_names": [
+      "Dhoti Kurta Set (Men) \u2013 Chhath / Janmashtami",
+      "Chhath Saree (Women) \u2013 Terai"
+    ],
+    "strength": 0.7,
+    "reason": "Traditional festival attire in the Terai commonly includes men\u2019s dhoti-kurta and women\u2019s saree.",
+    "source_urls": [
+      "https://trendoye.com/blogs/news/traditional-chhath-puja-sarees"
+    ]
+  },
+
+  {
+    "name": "Christmas Winter Picks",
+    "product_names": [
+      "Christmas Sweater (Unisex)",
+      "Santa Hat (Christmas)",
+      "Maghe Sankranti Beanie + Gloves Set"
+    ],
+    "strength": 0.7,
+    "reason": "Seasonal winter accessories and Christmas-themed items are often bought together.",
+    "source_urls": []
+  },
+
+  {
+    "name": "Halloween Costume Add-ons",
+    "product_names": [
+      "Halloween Cape (Costume Accessory)",
+      "Plain White T-Shirt (Unisex) \u2013 Holi"
+    ],
+    "strength": 0.55,
+    "reason": "Costume accessories are commonly paired with basic clothing layers.",
+    "source_urls": []
+  },
+
+  {
+    "name": "Maghe Sankranti Winter Layering Set (General)",
+    "product_names": [
+      "Maghe Sankranti Thermal Inner Set (Unisex)",
+      "Maghe Sankranti Sweater (Unisex)",
+      "Maghe Sankranti Wool Shawl (Unisex)",
+      "Maghe Sankranti Beanie + Gloves Set",
+      "Maghe Sankranti Dhaka Scarf (Unisex)"
+    ],
+    "strength": 0.85,
+    "reason": "Maghe Sankranti falls in winter; buyers often bundle inner layers with sweater/shawl/scarf and warm accessories.",
+    "source_urls": []
+  },
+
+  {
+    "name": "Maghe Sankranti (Magar) Cultural Set",
+    "product_names": [
+      "Maghe Sankranti Magar Women Set (Cholo + Phariya + Patuka)",
+      "Maghe Sankranti Magar Men Set (Kachhad + Bhoto)",
+      "Maghe Sankranti Magar Patuka (Waist Sash)",
+      "Maghe Sankranti Magar Ghalek Shawl (Women)"
+    ],
+    "strength": 0.85,
+    "reason": "Magar cultural outfits are complemented by patuka/ghalek-style shawls.",
+    "source_urls": []
+  },
+
+  {
+    "name": "Maghe Sankranti (Tharu) Cultural Set",
+    "product_names": [
+      "Maghe Sankranti Tharu Women Dress (Traditional)",
+      "Maghe Sankranti Rana Tharu Women Dress (Traditional)",
+      "Maghe Sankranti Tharu Men Set (Dhoti + Kurta)",
+      "Maghe Sankranti Tharu Silver Jewelry Set (Women)"
+    ],
+    "strength": 0.85,
+    "reason": "Tharu traditional wear is often paired with jewelry and complementary men\u2019s attire for community celebrations.",
+    "source_urls": []
+  },
+
+  {
+    "name": "Janai Purnima Thread Essentials",
+    "product_names": [
+      "Janai (Sacred Thread) Pack",
+      "Doro/Rakhi Thread Pack"
+    ],
+    "strength": 0.8,
+    "reason": "Janai Purnima involves renewing the sacred thread and tying protective doro/rakhi threads.",
+    "source_urls": [
+      "https://www.archaicnepal.com/blog/festival-of-sacred-thread-of-protection-janai-purnima/"
+    ]
+  },
+
+  {
+    "name": "Bratabandha Ceremony (Teen Boy) Add-ons",
+    "product_names": [
+      "Bratabandha Daura Suruwal (Teen Boy)",
+      "Bratabandha Dhaka Topi (Teen Boy)",
+      "Janai (Sacred Thread) Pack",
+      "Doro/Rakhi Thread Pack"
+    ],
+    "strength": 0.85,
+    "reason": "Bratabandha commonly includes traditional clothing plus janai and ritual threads.",
+    "source_urls": [
+      "https://www.archaicnepal.com/blog/festival-of-sacred-thread-of-protection-janai-purnima/"
+    ]
+  },
+
+  {
+    "name": "Buddha Jayanti (Buddhist Community Wear)",
+    "product_names": [
+      "Buddha Jayanti White Kurta (Unisex)",
+      "Tibetan Chuba (Lama) Set (Unisex)",
+      "Gurung Women Set (Tamu Lhosar) \u2013 Cholo + Phariya + Ghalek"
+    ],
+    "strength": 0.75,
+    "reason": "Buddha Jayanti observances often feature modest/traditional outfits; Himalayan/Buddhist community attire is relevant.",
+    "source_urls": [
+      "https://commons.wikimedia.org/wiki/Category:Statues_of_the_Buddha_in_Nepal"
+    ]
+  },
+
+  {
+    "name": "Shivaratri Devotional Set",
+    "product_names": [
+      "Shivaratri Rudraksha Mala (Accessory)",
+      "Buddha Jayanti White Kurta (Unisex)",
+      "Dhoti Kurta Set (Men) \u2013 Chhath / Janmashtami"
+    ],
+    "strength": 0.65,
+    "reason": "Rudraksha mala is commonly paired with simple traditional clothing for devotional observances.",
+    "source_urls": [
+      "https://commons.wikimedia.org/wiki/File:Rudraksha_mala.jpg"
+    ]
+  },
+
+  {
+    "name": "Newari Bridal Set",
+    "product_names": [
+      "Newari Bridal Saree Set (Women) \u2013 Newar",
+      "Haku Patasi + Chaubandi Cholo Set (Women)",
+      "Bhadgaunle Topi (Kalo Topi)"
+    ],
+    "strength": 0.7,
+    "reason": "Newar bridal items and Newari dress pieces are often cross-browsed and purchased together.",
+    "source_urls": [
+      "https://swodeshi.com/how-to-wear-newari-dress/"
+    ]
+  }
+]
+

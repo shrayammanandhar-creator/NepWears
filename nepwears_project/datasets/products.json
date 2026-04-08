@@ -1,0 +1,565 @@
+[
+  {
+    "name": "Haku Patasi + Chaubandi Cholo Set (Women)",
+    "type": "single",
+    "base_price_npr": 8900,
+    "stock_quantity": 12,
+    "tags": {
+      "caste": ["newar"],
+      "region": ["hilly", "kathmandu-valley"],
+      "gender": ["women"],
+      "age_group": ["adult"],
+      "festival": ["indra-jatra", "gai-jatra", "yomari-punhe", "tihar-mha-puja", "dashain"],
+      "category": ["newari-dress", "saree", "cultural-dress", "traditional"]
+    },
+    "images": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Haku_patasi.jpg", "alt": "Haku Patasi (Newar traditional black sari)" }
+    ]
+  },
+  {
+    "name": "Haku Patasi (Kids) Mini Set (Girl)",
+    "type": "single",
+    "base_price_npr": 5900,
+    "stock_quantity": 8,
+    "tags": {
+      "caste": ["newar"],
+      "region": ["hilly", "kathmandu-valley"],
+      "gender": ["kids", "girls"],
+      "age_group": ["kids"],
+      "event": ["pasni"],
+      "festival": ["indra-jatra", "gai-jatra", "yomari-punhe"],
+      "category": ["newari-dress", "kids-wear", "cultural-dress", "traditional"]
+    },
+    "images": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Haku_patasi.jpg", "alt": "Haku Patasi (reference image)" }
+    ]
+  },
+  {
+    "name": "Tapalan (Newar Traditional Men’s Long Shirt)",
+    "type": "single",
+    "base_price_npr": 7200,
+    "stock_quantity": 10,
+    "tags": {
+      "caste": ["newar"],
+      "region": ["hilly", "kathmandu-valley"],
+      "gender": ["men"],
+      "age_group": ["adult"],
+      "festival": ["indra-jatra", "gai-jatra", "yomari-punhe", "tihar-mha-puja"],
+      "category": ["newari-dress", "cultural-dress", "traditional", "menswear"]
+    },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Newar%20traditional%20clothing.jpg", "alt": "Newar traditional clothing (reference)" }
+    ]
+  },
+  {
+    "name": "Daura Suruwal (Men) Classic Set",
+    "type": "single",
+    "base_price_npr": 11500,
+    "stock_quantity": 15,
+    "tags": {
+      "caste": ["all"],
+      "region": ["all"],
+      "gender": ["men"],
+      "age_group": ["adult"],
+      "festival": ["nepali-new-year", "dashain", "tihar"],
+      "event": ["marriage", "bratabandha"],
+      "category": ["daura-suruwal", "traditional", "menswear"]
+    },
+    "images": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Daura_Suruwal_by_Mahalaxmi_Silwal.jpg", "alt": "Daura Suruwal (Nepali national dress)" }
+    ]
+  },
+  {
+    "name": "Daura Suruwal (Kids) Set",
+    "type": "single",
+    "base_price_npr": 6900,
+    "stock_quantity": 9,
+    "tags": {
+      "caste": ["all"],
+      "region": ["all"],
+      "gender": ["kids", "boys"],
+      "age_group": ["kids"],
+      "festival": ["nepali-new-year", "dashain", "tihar"],
+      "event": ["pasni"],
+      "category": ["daura-suruwal", "kids-wear", "traditional"]
+    },
+    "images": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Daura_Suruwal_by_Mahalaxmi_Silwal.jpg", "alt": "Daura Suruwal (reference)" }
+    ]
+  },
+  {
+    "name": "Dhaka Topi (Nepali Topi) Folded",
+    "type": "single",
+    "base_price_npr": 1600,
+    "stock_quantity": 40,
+    "tags": {
+      "caste": ["all"],
+      "region": ["all"],
+      "gender": ["men"],
+      "age_group": ["teen", "adult"],
+      "festival": ["nepali-new-year", "dashain", "tihar", "janai-purnima"],
+      "event": ["bratabandha", "marriage"],
+      "category": ["topi", "traditional", "accessory", "menswear", "dhaka-topi"]
+    },
+    "images": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Nepali_Dhaka_Topi_in_folded_position.jpg", "alt": "Dhaka Topi (Nepali topi)" }
+    ]
+  },
+  {
+    "name": "Bhadgaunle Topi (Kalo Topi)",
+    "type": "single",
+    "base_price_npr": 1400,
+    "stock_quantity": 30,
+    "tags": {
+      "caste": ["newar", "all"],
+      "region": ["hilly", "kathmandu-valley"],
+      "gender": ["men"],
+      "age_group": ["adult"],
+      "festival": ["dashain", "tihar", "indra-jatra", "gai-jatra"],
+      "category": ["topi", "traditional", "accessory", "menswear", "bhadgaunle-topi"]
+    },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bhadgaunle%20Topi.jpg", "alt": "Bhadgaunle Topi (reference)" }
+    ]
+  },
+
+  {
+    "name": "Gunyo Cholo Set (Girl)",
+    "type": "single",
+    "base_price_npr": 7500,
+    "stock_quantity": 7,
+    "tags": {
+      "caste": ["all"],
+      "region": ["hilly"],
+      "gender": ["kids", "girls"],
+      "age_group": ["kids"],
+      "event": ["pasni"],
+      "category": ["kids-wear", "cultural-dress", "traditional", "gunyo-cholo"]
+    },
+    "images": [
+      { "url": "https://houseofnepal.com.au/cdn/shop/files/FB-IMG_1739326671018.jpg", "alt": "Gunyo Cholo dress (reference)" }
+    ]
+  },
+
+  {
+    "name": "White Kurta (Men) – Holi Friendly",
+    "type": "single",
+    "base_price_npr": 3200,
+    "stock_quantity": 25,
+    "tags": {
+      "caste": ["all"],
+      "region": ["all"],
+      "gender": ["men"],
+      "age_group": ["adult"],
+      "festival": ["fagu-purnima-pahad", "fagu-purnima-terai"],
+      "category": ["kurta", "holi", "menswear"]
+    },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pyjama_kurta.jpg", "alt": "White kurta (reference)" }
+    ]
+  },
+  {
+    "name": "White Kurta (Women) – Holi Friendly",
+    "type": "single",
+    "base_price_npr": 3300,
+    "stock_quantity": 20,
+    "tags": {
+      "caste": ["all"],
+      "region": ["all"],
+      "gender": ["women"],
+      "age_group": ["adult"],
+      "festival": ["fagu-purnima-pahad", "fagu-purnima-terai"],
+      "category": ["kurta", "holi", "womenswear"]
+    },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pyjama_kurta.jpg", "alt": "White kurta (reference)" }
+    ]
+  },
+  {
+    "name": "Cotton Kurta Suruwal Set (Unisex)",
+    "type": "single",
+    "base_price_npr": 5200,
+    "stock_quantity": 18,
+    "tags": {
+      "caste": ["all"],
+      "region": ["all"],
+      "gender": ["men", "women"],
+      "age_group": ["adult"],
+      "festival": ["fagu-purnima-pahad", "fagu-purnima-terai", "krishna-janmastami", "shivaratri"],
+      "category": ["kurta-suruwal", "traditional", "unisex"]
+    },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kurta_pajamas_for_men_Indian_Dress.jpg", "alt": "Kurta set (reference)" }
+    ]
+  },
+  {
+    "name": "Plain White T-Shirt (Unisex) – Holi",
+    "type": "single",
+    "base_price_npr": 1200,
+    "stock_quantity": 50,
+    "tags": {
+      "caste": ["all"],
+      "region": ["all"],
+      "gender": ["all"],
+      "age_group": ["teen", "adult"],
+      "festival": ["fagu-purnima-pahad", "fagu-purnima-terai"],
+      "category": ["casual", "holi", "unisex"]
+    },
+    "images": [
+      { "url": "http://commons.wikimedia.org/wiki/Special:FilePath/T-Shirt.jpg", "alt": "Plain t-shirt (reference)" }
+    ]
+  },
+  {
+    "name": "Color-Safe Dupatta/Scarf (Unisex) – Holi",
+    "type": "single",
+    "base_price_npr": 900,
+    "stock_quantity": 35,
+    "tags": {
+      "caste": ["all"],
+      "region": ["all"],
+      "gender": ["all"],
+      "age_group": ["all"],
+      "festival": ["fagu-purnima-pahad", "fagu-purnima-terai"],
+      "category": ["scarf", "accessory", "holi", "unisex"]
+    },
+    "images": [
+      { "url": "http://commons.wikimedia.org/wiki/Special:FilePath/Seminole_patchwork_shawl.jpg", "alt": "Scarf/shawl (reference)" }
+    ]
+  },
+
+  {
+    "name": "Red Sari + Blouse Set (Women) – Teej Special",
+    "type": "single",
+    "base_price_npr": 9800,
+    "stock_quantity": 11,
+    "tags": {
+      "caste": ["all", "bahun", "chettri"],
+      "region": ["all"],
+      "gender": ["women"],
+      "age_group": ["adult"],
+      "festival": ["teej"],
+      "category": ["saree", "teej", "womenswear", "traditional"]
+    },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Red_saree_look_for_girl.jpg", "alt": "Red sari (reference)" }
+    ]
+  },
+  {
+    "name": "Kurta Suruwal Set (Women) – Teej",
+    "type": "single",
+    "base_price_npr": 6200,
+    "stock_quantity": 14,
+    "tags": {
+      "caste": ["all", "bahun", "chettri"],
+      "region": ["all"],
+      "gender": ["women"],
+      "age_group": ["adult"],
+      "festival": ["teej", "dashain", "tihar"],
+      "category": ["kurta-suruwal", "teej", "womenswear"]
+    },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pyjama_kurta.jpg", "alt": "Kurta suruwal (reference)" }
+    ]
+  },
+
+  {
+    "name": "Dhoti Kurta Set (Men) – Chhath / Janmashtami",
+    "type": "single",
+    "base_price_npr": 6400,
+    "stock_quantity": 10,
+    "tags": {
+      "caste": ["madhesi", "all"],
+      "region": ["terai"],
+      "gender": ["men"],
+      "age_group": ["adult"],
+      "festival": ["chaath-parwa", "krishna-janmastami", "shivaratri"],
+      "category": ["dhoti", "kurta", "terai", "menswear", "traditional"]
+    },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Man_in_Dhoti_Kurta.JPG", "alt": "Dhoti kurta (reference)" }
+    ]
+  },
+  {
+    "name": "Chhath Saree (Women) – Terai",
+    "type": "single",
+    "base_price_npr": 9200,
+    "stock_quantity": 8,
+    "tags": {
+      "caste": ["madhesi", "all"],
+      "region": ["terai"],
+      "gender": ["women"],
+      "age_group": ["adult"],
+      "festival": ["chaath-parwa"],
+      "category": ["saree", "terai", "chhath", "traditional"]
+    },
+    "images": [
+      { "url": "https://laxmipati.com/cdn/shop/files/chhath_hero.jpg", "alt": "Chhath saree (reference collection image)" }
+    ]
+  },
+
+  {
+    "name": "Santa Hat (Christmas)",
+    "type": "single",
+    "base_price_npr": 450,
+    "stock_quantity": 80,
+    "tags": {
+      "caste": ["all"],
+      "region": ["all"],
+      "gender": ["all"],
+      "age_group": ["all"],
+      "festival": ["christmas"],
+      "category": ["christmas", "accessory", "winter"]
+    },
+    "images": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Santa_hat.svg", "alt": "Santa hat" }
+    ]
+  },
+  {
+    "name": "Halloween Cape (Costume Accessory)",
+    "type": "single",
+    "base_price_npr": 1800,
+    "stock_quantity": 30,
+    "tags": {
+      "caste": ["all"],
+      "region": ["all"],
+      "gender": ["all"],
+      "age_group": ["teen", "adult"],
+      "occasion": ["halloween"],
+      "category": ["halloween", "costume", "accessory"]
+    },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Halloween%20costume.jpg", "alt": "Halloween costume (reference)" }
+    ]
+  },
+
+  { "name": "Maghe Sankranti Wool Shawl (Unisex)", "type": "single", "base_price_npr": 2800, "stock_quantity": 24,
+    "tags": { "caste": ["all"], "region": ["hilly", "himalayan", "terai"], "gender": ["all"], "age_group": ["adult"],
+      "festival": ["maghe-sankranti"], "category": ["winter", "shawl", "traditional", "maghe"] }, "images": [
+        { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shawl_MET_1979.346.199.jpg", "alt": "Shawl (reference)" }
+      ] },
+  { "name": "Maghe Sankranti Sweater (Unisex)", "type": "single", "base_price_npr": 3200, "stock_quantity": 18,
+    "tags": { "caste": ["all"], "region": ["all"], "gender": ["all"], "age_group": ["teen", "adult"],
+      "festival": ["maghe-sankranti"], "category": ["winter", "sweater"] }, "images": [
+        { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sweater_wiki.jpg", "alt": "Sweater (reference)" }
+      ] },
+  { "name": "Maghe Sankranti Thermal Inner Set (Unisex)", "type": "single", "base_price_npr": 2100, "stock_quantity": 30,
+    "tags": { "caste": ["all"], "region": ["all"], "gender": ["all"], "age_group": ["adult"],
+      "festival": ["maghe-sankranti"], "category": ["winter", "innerwear"] }, "images": [
+        { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thermal_underwear.jpg", "alt": "Thermal innerwear (reference)" }
+      ] },
+  { "name": "Maghe Sankranti Beanie + Gloves Set", "type": "package", "base_price_npr": 1600, "stock_quantity": 40,
+    "tags": { "caste": ["all"], "region": ["all"], "gender": ["all"], "age_group": ["all"],
+      "festival": ["maghe-sankranti", "christmas"], "category": ["winter", "accessory"] }, "images": [
+        { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Winter_gloves_and_hat.jpg", "alt": "Beanie and gloves (reference)" }
+      ] },
+  { "name": "Maghe Sankranti Dhaka Scarf (Unisex)", "type": "single", "base_price_npr": 1500, "stock_quantity": 26,
+    "tags": { "caste": ["all"], "region": ["hilly"], "gender": ["all"], "age_group": ["adult"],
+      "festival": ["maghe-sankranti"], "category": ["winter", "scarf", "dhaka"] }, "images": [
+        { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wool_scarf.jpg", "alt": "Scarf (reference)" }
+      ] },
+
+  { "name": "Maghe Sankranti Magar Women Set (Cholo + Phariya + Patuka)", "type": "package", "base_price_npr": 13900, "stock_quantity": 4,
+    "tags": { "caste": ["magar"], "region": ["hilly"], "gender": ["women"], "age_group": ["adult"],
+      "festival": ["maghe-sankranti"], "category": ["magar-dress", "cultural-dress", "package", "traditional"] },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl_wearing_traditional_Magar_dress,_Nepal-070A0920.jpg", "alt": "Traditional Magar dress (reference)" }
+    ]
+  },
+  { "name": "Maghe Sankranti Magar Men Set (Kachhad + Bhoto)", "type": "package", "base_price_npr": 12500, "stock_quantity": 4,
+    "tags": { "caste": ["magar"], "region": ["hilly"], "gender": ["men"], "age_group": ["adult"],
+      "festival": ["maghe-sankranti"], "category": ["magar-dress", "cultural-dress", "package", "traditional"] },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Magar%20Cultural%20Dress.jpg", "alt": "Magar cultural dress (reference)" }
+    ]
+  },
+  { "name": "Maghe Sankranti Tharu Women Dress (Traditional)", "type": "single", "base_price_npr": 11800, "stock_quantity": 4,
+    "tags": { "caste": ["tharu"], "region": ["terai"], "gender": ["women"], "age_group": ["adult"],
+      "festival": ["maghe-sankranti"], "category": ["tharu-dress", "cultural-dress", "traditional", "maghi"] },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tharu_dress.jpg", "alt": "Tharu dress (reference)" }
+    ]
+  },
+  { "name": "Maghe Sankranti Rana Tharu Women Dress (Traditional)", "type": "single", "base_price_npr": 12500, "stock_quantity": 3,
+    "tags": { "caste": ["tharu"], "region": ["terai"], "gender": ["women"], "age_group": ["adult"],
+      "festival": ["maghe-sankranti"], "category": ["tharu-dress", "cultural-dress", "traditional", "maghi"] },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cultural_dress_of_woman_Rana_Tharu_cast_of_Nepal.(%E0%A4%B0%E0%A4%BE%E0%A4%A8%E0%A4%BE_%E0%A4%A5%E0%A4%BE%E0%A4%B0%E0%A5%81%E0%A4%95%E0%A5%8B_%E0%A4%AE%E0%A4%B9%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%95%E0%A5%8B_%E0%A4%AA%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%A8.jpg", "alt": "Rana Tharu women's cultural dress (reference)" }
+    ]
+  },
+  { "name": "Maghe Sankranti Tharu Men Set (Dhoti + Kurta)", "type": "package", "base_price_npr": 6900, "stock_quantity": 6,
+    "tags": { "caste": ["tharu"], "region": ["terai"], "gender": ["men"], "age_group": ["adult"],
+      "festival": ["maghe-sankranti"], "category": ["tharu-dress", "dhoti", "kurta", "traditional", "maghi", "package"] },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Man_in_Dhoti_Kurta.JPG", "alt": "Dhoti kurta (reference)" }
+    ]
+  },
+  { "name": "Maghe Sankranti Tharu Silver Jewelry Set (Women)", "type": "single", "base_price_npr": 5400, "stock_quantity": 6,
+    "tags": { "caste": ["tharu"], "region": ["terai"], "gender": ["women"], "age_group": ["adult"],
+      "festival": ["maghe-sankranti"], "category": ["tharu-dress", "jewelry", "accessory", "maghi"] },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Silver_jewellery_set.jpg", "alt": "Silver jewelry (reference)" }
+    ]
+  },
+  { "name": "Maghe Sankranti Magar Ghalek Shawl (Women)", "type": "single", "base_price_npr": 3100, "stock_quantity": 8,
+    "tags": { "caste": ["magar"], "region": ["hilly"], "gender": ["women"], "age_group": ["adult"],
+      "festival": ["maghe-sankranti"], "category": ["magar-dress", "shawl", "cultural-dress", "traditional"] },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shawl_MET_1979.346.199.jpg", "alt": "Shawl (reference)" }
+    ]
+  },
+  { "name": "Maghe Sankranti Magar Patuka (Waist Sash)", "type": "single", "base_price_npr": 900, "stock_quantity": 18,
+    "tags": { "caste": ["magar"], "region": ["hilly"], "gender": ["all"], "age_group": ["adult"],
+      "festival": ["maghe-sankranti"], "category": ["magar-dress", "accessory", "patuka"] },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Patuka.jpg", "alt": "Waist sash (reference)" }
+    ]
+  },
+
+  { "name": "Lakhe (Lakhey) Costume Mask – Newar Jatra Performance",
+    "type": "single", "base_price_npr": 8500, "stock_quantity": 3,
+    "tags": { "caste": ["newar"], "region": ["hilly", "kathmandu-valley"], "gender": ["men"], "age_group": ["adult"],
+      "festival": ["indra-jatra", "ghode-jatra", "gai-jatra"], "category": ["newari-dress", "mask", "performance", "jatra"] },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lakhey,%20Kathmandu.jpg", "alt": "Lakhey performer in Kathmandu (reference)" }
+    ]
+  },
+  { "name": "Lakhe (Lakhey) Full Costume Set – Newar Cultural Performance",
+    "type": "package", "base_price_npr": 22500, "stock_quantity": 1,
+    "tags": { "caste": ["newar"], "region": ["hilly", "kathmandu-valley"], "gender": ["men"], "age_group": ["adult"],
+      "festival": ["indra-jatra", "ghode-jatra"], "category": ["newari-dress", "costume", "performance", "jatra", "package"] },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mipwa%20Lakhey,%20Patan,%20Lalitpur.jpg", "alt": "Mipwa Lakhey in Patan (reference)" }
+    ]
+  },
+  { "name": "Sweta Bhairav Mask (Replica) – Jatra Display/Performance",
+    "type": "single", "base_price_npr": 9800, "stock_quantity": 2,
+    "tags": { "caste": ["newar"], "region": ["hilly", "kathmandu-valley"], "gender": ["all"], "age_group": ["adult"],
+      "festival": ["indra-jatra"], "category": ["newari-dress", "mask", "performance", "jatra"] },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Kaal_Bhairab_and_Mask_of_Sweta_Bhairab.jpg", "alt": "Sweta Bhairab mask (reference)" }
+    ]
+  },
+  { "name": "Bhairav Mask (Shiva Bhairava) – Cultural Replica",
+    "type": "single", "base_price_npr": 7600, "stock_quantity": 3,
+    "tags": { "caste": ["newar", "all"], "region": ["hilly", "kathmandu-valley"], "gender": ["all"], "age_group": ["adult"],
+      "festival": ["indra-jatra", "ghode-jatra"], "category": ["mask", "cultural", "performance"] },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nepal,%20maschera%20di%20shiva%20bhairava,%20xvi-inizio%20xvii%20sec.JPG", "alt": "Shiva Bhairava mask (reference)" }
+    ]
+  },
+  { "name": "Bhadgaunle Topi (Kalo Topi)",
+    "type": "single", "base_price_npr": 1400, "stock_quantity": 30,
+    "tags": { "caste": ["newar", "all"], "region": ["hilly", "kathmandu-valley"], "gender": ["men"], "age_group": ["adult"],
+      "festival": ["dashain", "tihar", "indra-jatra", "gai-jatra"], "category": ["topi", "traditional", "accessory", "menswear", "bhadgaunle-topi"] },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bhadgaunle%20Topi.jpg", "alt": "Bhadgaunle Topi (reference)" }
+    ]
+  },
+
+  { "name": "Janai (Sacred Thread) Pack", "type": "single", "base_price_npr": 350, "stock_quantity": 120,
+    "tags": { "caste": ["bahun", "chettri", "all"], "region": ["all"], "gender": ["men"], "age_group": ["teen", "adult"],
+      "festival": ["janai-purnima"], "event": ["bratabandha"], "category": ["ritual", "accessory", "janai"] }, "images": [
+        { "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Rakhi_thread.jpg", "alt": "Sacred thread (reference)" }
+      ] },
+  { "name": "Doro/Rakhi Thread Pack", "type": "single", "base_price_npr": 200, "stock_quantity": 160,
+    "tags": { "caste": ["all"], "region": ["all"], "gender": ["all"], "age_group": ["all"],
+      "festival": ["janai-purnima"], "category": ["ritual", "accessory"] }, "images": [
+        { "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Rakhi_thread.jpg", "alt": "Thread pack (reference)" }
+      ] },
+  { "name": "Bratabandha Daura Suruwal (Teen Boy)", "type": "single", "base_price_npr": 9800, "stock_quantity": 7,
+    "tags": { "caste": ["bahun", "chettri"], "region": ["all"], "gender": ["men"], "age_group": ["teen"],
+      "festival": ["janai-purnima"], "event": ["bratabandha"], "category": ["daura-suruwal", "traditional"] }, "images": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Daura_Suruwal_by_Mahalaxmi_Silwal.jpg", "alt": "Daura Suruwal (reference)" }
+    ] },
+  { "name": "Bratabandha Dhaka Topi (Teen Boy)", "type": "single", "base_price_npr": 1600, "stock_quantity": 20,
+    "tags": { "caste": ["bahun", "chettri", "all"], "region": ["all"], "gender": ["men"], "age_group": ["teen"],
+      "festival": ["janai-purnima"], "event": ["bratabandha"], "category": ["topi", "dhaka-topi"] }, "images": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Nepali_Dhaka_Topi_in_folded_position.jpg", "alt": "Dhaka Topi" }
+    ] },
+  { "name": "Bratabandha Waistcoat (Men)", "type": "single", "base_price_npr": 2600, "stock_quantity": 16,
+    "tags": { "caste": ["all"], "region": ["all"], "gender": ["men"], "age_group": ["teen", "adult"],
+      "event": ["bratabandha", "marriage"], "category": ["formal", "menswear"] }, "images": [
+        { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Waistcoat.jpg", "alt": "Waistcoat (reference)" }
+      ] },
+
+  { "name": "Marriage Saree (Women) – Classic Red", "type": "single", "base_price_npr": 14500, "stock_quantity": 6,
+    "tags": { "caste": ["all"], "region": ["all"], "gender": ["women"], "age_group": ["adult"],
+      "event": ["marriage"], "festival": ["dashain", "tihar"], "category": ["saree", "bridal", "womenswear"] }, "images": [
+        { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Red_saree_look_for_girl.jpg", "alt": "Red bridal saree (reference)" }
+      ] },
+  { "name": "Newari Bridal Saree Set (Women) – Newar", "type": "package", "base_price_npr": 18900, "stock_quantity": 3,
+    "tags": { "caste": ["newar"], "region": ["hilly", "kathmandu-valley"], "gender": ["women"], "age_group": ["adult"],
+      "event": ["marriage"], "category": ["newari-dress", "bridal", "package"] }, "images": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Haku_patasi.jpg", "alt": "Newari bridal reference" }
+    ] },
+  { "name": "Marriage Daura Suruwal (Men) – Premium", "type": "single", "base_price_npr": 15500, "stock_quantity": 4,
+    "tags": { "caste": ["all"], "region": ["all"], "gender": ["men"], "age_group": ["adult"],
+      "event": ["marriage"], "category": ["daura-suruwal", "formal", "menswear"] }, "images": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Daura_Suruwal_by_Mahalaxmi_Silwal.jpg", "alt": "Daura Suruwal (reference)" }
+    ] },
+  { "name": "Dhaka Topi (Men) – Wedding Edition", "type": "single", "base_price_npr": 1900, "stock_quantity": 15,
+    "tags": { "caste": ["all"], "region": ["all"], "gender": ["men"], "age_group": ["adult"],
+      "event": ["marriage"], "category": ["topi", "dhaka-topi", "formal"] }, "images": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Nepali_Dhaka_Topi_in_folded_position.jpg", "alt": "Dhaka Topi" }
+    ] },
+  { "name": "Wedding Shawl (Unisex)", "type": "single", "base_price_npr": 2200, "stock_quantity": 18,
+    "tags": { "caste": ["all"], "region": ["all"], "gender": ["all"], "age_group": ["adult"],
+      "event": ["marriage"], "category": ["shawl", "formal", "accessory"] }, "images": [
+        { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shawl_MET_1979.346.199.jpg", "alt": "Formal shawl (reference)" }
+      ] },
+
+  { "name": "Pasni Kurta Suruwal (Kids) – Unisex", "type": "single", "base_price_npr": 4800, "stock_quantity": 12,
+    "tags": { "caste": ["all"], "region": ["all"], "gender": ["kids"], "age_group": ["kids"],
+      "event": ["pasni"], "category": ["kids-wear", "traditional"] }, "images": [
+        { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kurta_pajamas_for_men_Indian_Dress.jpg", "alt": "Kids kurta set (reference)" }
+      ] },
+  { "name": "Pasni Dhaka Topi (Kids)", "type": "single", "base_price_npr": 900, "stock_quantity": 25,
+    "tags": { "caste": ["all"], "region": ["all"], "gender": ["kids", "boys"], "age_group": ["kids"],
+      "event": ["pasni"], "category": ["kids-wear", "topi", "dhaka-topi"] }, "images": [
+      { "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Nepali_Dhaka_Topi_in_folded_position.jpg", "alt": "Dhaka Topi (reference)" }
+    ] },
+
+  { "name": "Dashain Women Kurta Suruwal (Women)", "type": "single", "base_price_npr": 6900, "stock_quantity": 9,
+    "tags": { "caste": ["all"], "region": ["all"], "gender": ["women"], "age_group": ["adult"],
+      "festival": ["dashain-vijaya-dashami"], "category": ["dashain", "kurta-suruwal", "womenswear"] }, "images": [
+        { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pyjama_kurta.jpg", "alt": "Kurta suruwal (reference)" }
+      ] },
+  { "name": "Tihar Deusi-Bhailo Kurta (Unisex)", "type": "single", "base_price_npr": 5400, "stock_quantity": 12,
+    "tags": { "caste": ["all"], "region": ["all"], "gender": ["all"], "age_group": ["teen", "adult"],
+      "festival": ["tihar-laxmi-puja", "tihar-bhai-tika"], "category": ["tihar", "kurta", "traditional"] }, "images": [
+        { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pyjama_kurta.jpg", "alt": "Kurta (reference)" }
+      ] },
+
+  { "name": "Buddha Jayanti White Kurta (Unisex)", "type": "single", "base_price_npr": 4100, "stock_quantity": 14,
+    "tags": { "caste": ["all"], "region": ["all"], "gender": ["all"], "age_group": ["adult"],
+      "festival": ["buddha-jayanti"], "category": ["kurta", "modest", "traditional"] }, "images": [
+        { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pyjama_kurta.jpg", "alt": "White kurta (reference)" }
+      ] },
+
+  { "name": "Gurung Women Set (Tamu Lhosar) – Cholo + Phariya + Ghalek", "type": "package", "base_price_npr": 14900, "stock_quantity": 4,
+    "tags": { "caste": ["gurung"], "region": ["hilly"], "gender": ["women"], "age_group": ["adult"],
+      "festival": ["tamu-lhosar", "buddha-jayanti"], "category": ["lhosar", "cultural-dress", "package"] }, "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gurung_Tamu_Lhosar_2018_03.jpg", "alt": "Gurung dress (reference)" }
+    ] },
+
+  { "name": "Christmas Sweater (Unisex)", "type": "single", "base_price_npr": 2900, "stock_quantity": 20,
+    "tags": { "caste": ["all"], "region": ["all"], "gender": ["all"], "age_group": ["teen", "adult"],
+      "festival": ["christmas"], "category": ["christmas", "winter", "sweater"] }, "images": [
+        { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sweater_wiki.jpg", "alt": "Sweater (reference)" }
+      ] },
+
+  { "name": "Tibetan Chuba (Lama) Set (Unisex)", "type": "package", "base_price_npr": 16800, "stock_quantity": 5,
+    "tags": { "caste": ["lama", "sherpa"], "region": ["himalayan"], "gender": ["men", "women"], "age_group": ["adult"],
+      "festival": ["buddha-jayanti", "sonam-lhosar", "gyalpo-lhosar"], "category": ["buddhist", "cultural-dress", "package", "traditional"] },
+    "images": [
+      { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Getting%20ready%20for%20Losar.jpg", "alt": "Tibetan dress (reference)" }
+    ]
+  },
+
+  { "name": "Shivaratri Rudraksha Mala (Accessory)", "type": "single", "base_price_npr": 650, "stock_quantity": 40,
+    "tags": { "caste": ["all"], "region": ["all"], "gender": ["all"], "age_group": ["teen", "adult"],
+      "festival": ["shivaratri"], "category": ["ritual", "accessory", "rudraksha"] }, "images": [
+        { "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rudraksha_mala.jpg", "alt": "Rudraksha mala (reference)" }
+      ] }
+]
+

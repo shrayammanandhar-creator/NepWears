@@ -1,0 +1,227 @@
+{% extends "base.html" %}
+{% load querystring %}
+{% load pricing_tags %}
+
+{% block title %}NepWears | Products{% endblock %}
+
+{% block content %}
+  <div class="row g-4">
+    <div class="col-lg-3 d-none d-lg-block">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Filters</h5>
+          <form method="get" action="{% url 'products:list' %}">
+            <div class="mb-3">
+              <label class="form-label">Search</label>
+              <input class="form-control" name="q" value="{{ request.GET.q }}" placeholder="newar dress, dhaka topi..." />
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Gender</label>
+              <div class="d-flex flex-wrap gap-2">
+                <label class="btn btn-outline-dark btn-sm"><input class="form-check-input me-1" type="checkbox" name="gender" value="men"> Men</label>
+                <label class="btn btn-outline-dark btn-sm"><input class="form-check-input me-1" type="checkbox" name="gender" value="women"> Women</label>
+                <label class="btn btn-outline-dark btn-sm"><input class="form-check-input me-1" type="checkbox" name="gender" value="kids"> Kids</label>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Age group</label>
+              <div class="d-flex flex-wrap gap-2">
+                <label class="btn btn-outline-dark btn-sm"><input class="form-check-input me-1" type="checkbox" name="age_group" value="kids"> Kids</label>
+                <label class="btn btn-outline-dark btn-sm"><input class="form-check-input me-1" type="checkbox" name="age_group" value="teen"> Teen</label>
+                <label class="btn btn-outline-dark btn-sm"><input class="form-check-input me-1" type="checkbox" name="age_group" value="adult"> Adult</label>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Region</label>
+              <div class="d-flex flex-wrap gap-2">
+                <label class="btn btn-outline-dark btn-sm"><input class="form-check-input me-1" type="checkbox" name="region" value="himalayan"> Himalayan</label>
+                <label class="btn btn-outline-dark btn-sm"><input class="form-check-input me-1" type="checkbox" name="region" value="hilly"> Hilly</label>
+                <label class="btn btn-outline-dark btn-sm"><input class="form-check-input me-1" type="checkbox" name="region" value="terai"> Terai</label>
+                <label class="btn btn-outline-dark btn-sm"><input class="form-check-input me-1" type="checkbox" name="region" value="kathmandu-valley"> Kathmandu Valley</label>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Festival</label>
+              <input class="form-control" name="festival" value="{{ request.GET.festival }}" placeholder="dashain-vijaya-dashami, indra-jatra..." />
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Caste/community</label>
+              <input class="form-control" name="caste" value="{{ request.GET.caste }}" placeholder="newar, magar, tharu..." />
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Price range ({{ currency }})</label>
+              <div class="d-flex gap-2">
+                <input class="form-control" type="number" step="0.01" name="min_price" value="{{ request.GET.min_price }}" placeholder="Min" />
+                <input class="form-control" type="number" step="0.01" name="max_price" value="{{ request.GET.max_price }}" placeholder="Max" />
+              </div>
+            </div>
+
+            <div class="d-flex gap-2">
+              <button class="btn btn-warning w-100" type="submit">Apply</button>
+              <a class="btn btn-outline-dark w-100" href="{% url 'products:list' %}">Reset</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-9">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <button class="btn btn-outline-dark d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#nwFilters">
+      Filters
+    </button>
+    <div class="text-muted small">Tip: search “newar dress”, “magar”, “haku patasi”</div>
+  </div>
+
+      <div class="d-flex justify-content-between align-items-center mb-2">
+        <div>
+          <h3 class="mb-0">Products</h3>
+          {% if request.GET.q %}
+            <div class="text-muted">Search results for “<span class="fw-semibold">{{ request.GET.q }}</span>”</div>
+          {% endif %}
+        </div>
+        <div class="text-muted small">{{ page_obj.paginator.count }} items</div>
+      </div>
+
+      <div class="row g-3">
+        {% for p in products %}
+          <div class="col-6 col-md-4 col-xl-3">
+            <div class="card h-100">
+              {% with img=p.images.first %}
+                {% if img %}
+                  {% if img.image %}
+                    <img class="card-img-top nw-card-img" src="{{ img.image.url }}" alt="{{ img.alt_text|default:p.name }}">
+                  {% elif img.source_url %}
+                    <img class="card-img-top nw-card-img" src="{{ img.source_url }}" alt="{{ img.alt_text|default:p.name }}">
+                  {% else %}
+                    <div class="nw-img-placeholder nw-card-img">NW</div>
+                  {% endif %}
+                {% else %}
+                  <div class="nw-img-placeholder nw-card-img">NW</div>
+                {% endif %}
+              {% endwith %}
+              <div class="card-body">
+                <div class="fw-semibold">{{ p.name }}</div>
+                <div class="text-muted small">{{ p.type|title }}</div>
+                <div class="fw-bold mt-2">{{ currency_symbol }}{{ p.base_price_npr|price_in:currency }}</div>
+                {% if p.stock_alert_message %}
+                  <div class="badge text-bg-warning mt-2">{{ p.stock_alert_message }}</div>
+                {% endif %}
+              </div>
+              <div class="card-footer bg-white border-0 d-flex gap-2">
+                <a href="{% url 'products:detail' p.id %}" class="btn btn-sm btn-outline-dark w-100">View</a>
+                <form method="post" action="{% url 'orders:add_to_cart' p.id %}" class="w-100">
+                  {% csrf_token %}
+                  <input type="hidden" name="next" value="{{ request.get_full_path }}">
+                  <button class="btn btn-sm btn-warning w-100" type="submit">Add</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        {% empty %}
+          <div class="col-12">
+            <div class="alert alert-secondary">No matching products.</div>
+          </div>
+        {% endfor %}
+      </div>
+
+      {% if is_paginated %}
+        <nav class="mt-3">
+          <ul class="pagination">
+            {% if page_obj.has_previous %}
+              <li class="page-item"><a class="page-link" href="?{% querystring request.GET 'page' page_obj.previous_page_number %}">Previous</a></li>
+            {% else %}
+              <li class="page-item disabled"><span class="page-link">Previous</span></li>
+            {% endif %}
+
+            <li class="page-item disabled"><span class="page-link">Page {{ page_obj.number }} / {{ page_obj.paginator.num_pages }}</span></li>
+
+            {% if page_obj.has_next %}
+              <li class="page-item"><a class="page-link" href="?{% querystring request.GET 'page' page_obj.next_page_number %}">Next</a></li>
+            {% else %}
+              <li class="page-item disabled"><span class="page-link">Next</span></li>
+            {% endif %}
+          </ul>
+        </nav>
+      {% endif %}
+    </div>  {# col-lg-9 #}
+  </div>    {# row #}
+
+  <!-- Filters (offcanvas on mobile, sidebar on desktop) -->
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="nwFilters">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title">Filters</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+      <form id="nwFiltersForm" method="get" action="{% url 'products:list' %}">
+        <div class="mb-3">
+          <label class="form-label">Search</label>
+          <input class="form-control" name="q" value="{{ request.GET.q }}" placeholder="newar dress, dhaka topi..." />
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Gender</label>
+          <div class="d-flex flex-wrap gap-2">
+            <label class="btn btn-outline-dark btn-sm">
+              <input class="form-check-input me-1" type="checkbox" name="gender" value="men"> Men
+            </label>
+            <label class="btn btn-outline-dark btn-sm">
+              <input class="form-check-input me-1" type="checkbox" name="gender" value="women"> Women
+            </label>
+            <label class="btn btn-outline-dark btn-sm">
+              <input class="form-check-input me-1" type="checkbox" name="gender" value="kids"> Kids
+            </label>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Age group</label>
+          <div class="d-flex flex-wrap gap-2">
+            <label class="btn btn-outline-dark btn-sm"><input class="form-check-input me-1" type="checkbox" name="age_group" value="kids"> Kids</label>
+            <label class="btn btn-outline-dark btn-sm"><input class="form-check-input me-1" type="checkbox" name="age_group" value="teen"> Teen</label>
+            <label class="btn btn-outline-dark btn-sm"><input class="form-check-input me-1" type="checkbox" name="age_group" value="adult"> Adult</label>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Region</label>
+          <div class="d-flex flex-wrap gap-2">
+            <label class="btn btn-outline-dark btn-sm"><input class="form-check-input me-1" type="checkbox" name="region" value="himalayan"> Himalayan</label>
+            <label class="btn btn-outline-dark btn-sm"><input class="form-check-input me-1" type="checkbox" name="region" value="hilly"> Hilly</label>
+            <label class="btn btn-outline-dark btn-sm"><input class="form-check-input me-1" type="checkbox" name="region" value="terai"> Terai</label>
+            <label class="btn btn-outline-dark btn-sm"><input class="form-check-input me-1" type="checkbox" name="region" value="kathmandu-valley"> Kathmandu Valley</label>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Festival</label>
+          <input class="form-control" name="festival" value="{{ request.GET.festival }}" placeholder="dashain-vijaya-dashami, indra-jatra..." />
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Caste/community</label>
+          <input class="form-control" name="caste" value="{{ request.GET.caste }}" placeholder="newar, magar, tharu..." />
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Price range ({{ currency }})</label>
+          <div class="d-flex gap-2">
+            <input class="form-control" type="number" step="0.01" name="min_price" value="{{ request.GET.min_price }}" placeholder="Min" />
+            <input class="form-control" type="number" step="0.01" name="max_price" value="{{ request.GET.max_price }}" placeholder="Max" />
+          </div>
+        </div>
+
+        <div class="d-flex gap-2">
+          <button class="btn btn-warning w-100" type="submit">Apply</button>
+          <a class="btn btn-outline-dark w-100" href="{% url 'products:list' %}">Reset</a>
+        </div>
+      </form>
+    </div>
+  </div>
+{% endblock %}
+
